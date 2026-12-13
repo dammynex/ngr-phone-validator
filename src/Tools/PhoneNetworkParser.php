@@ -37,6 +37,7 @@ class PhoneNetworkParser
             '0916',
             '0707',
             '0201',
+            '0910'
         ),
 
         self::NETWORK_AIRTEL => array(
